@@ -1,5 +1,5 @@
 // Huyền Không Trạch Nhật — bộ nhớ đệm riêng, tiền tố 'trachnhat-'
-const CACHE='trachnhat-v151-20261221', PFX='trachnhat-';
+const CACHE='trachnhat-v151-20261222', PFX='trachnhat-';
 const CORE=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-180.png'];
 self.addEventListener('install',e=>{self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE).catch(()=>{})));});
